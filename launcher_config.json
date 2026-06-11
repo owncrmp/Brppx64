@@ -1,0 +1,56 @@
+{
+  "project_name": "CRYSTAL BONUS",
+  "logo_url": "https://i.postimg.cc/KzMZZ8dS/logo.png",
+  "background_url": "",
+
+  "urls": {
+    "cdn": "https://6942f009858f5.xvest5.ru/brilliant-cdn/",
+    "donate": "https://vk.ru/prmcv1
+    "forum": "https://forum-crystal-bonus.csamp.ru",
+    "support": "https://vk.ru/prmcv1",
+    "telegram": "https://t.me/+1e1Gie_WTdU5YjFi",
+    "vk": "https://vk.ru/crystalbonus_cm",
+    "discord": "none",
+    "privacy": "none"
+  },
+
+  "servers": [
+    {
+      "name": "Moscow #1",
+      "ip": "188.127.241.74",
+      "port": 1175,
+      "x2": false,
+      "online": 0,
+      "maxonline": 50
+    },
+{
+      "name": "Sevasopol #2",
+      "ip": "141.95.190.145",
+      "port": 1357,
+      "x2": false,
+      "online": 0,
+      "maxonline": 50
+}
+  ],
+
+  "news": [
+    {
+      "title": "МЫ ОТКРЫЛИСЬ!",
+      "image": "https://i.postimg.cc/xChB1GLB/logo.png",
+      "text": "Добро пожаловать на crystal bonus!",
+      "date": "2026-06-05"
+    }
+  ],
+
+  "cache": {
+    "enabled": true,
+    "api_url": "https://6942f009858f5.xvest5.ru/brilliant-cdn/api.json",
+    "files_url": "https://6942f009858f5.xvest5.ru/brilliant-cdn/files"
+  },
+
+  "version": {
+    "code": 612622272,
+    "name": "1.0.0",
+    "apk_url": ""
+  }
+}
